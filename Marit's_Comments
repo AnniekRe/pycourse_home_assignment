@@ -1,0 +1,9 @@
+Hi hi!!!
+
+Here are some things that I liked about your code:
+- Generally, your code is really concise, it's clear and easy to follow
+- I like that you added markdown cells to title the different sections of the assignment
+- For the histograms, I like that you fixed the problem of the huge amount of voxels with 0 intensity by splitting the data into two (one with values of 0, and one without values of 0), I think that was smart!
+- I also like that you did the extra thing at the end that allows you to see individual slices, perhaps you could add labels to the axes there to make it easier to interpret.
+
+Other than that, my only feedback would be changing the coordinates in the anatomical data visualization. They are not quite aligned yet with the brain area that has the most activity.
